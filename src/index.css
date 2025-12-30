@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rescript-50: oklch(97% 0.02 27);
+  --color-rescript-100: oklch(93% 0.04 27);
+  --color-rescript-200: oklch(87% 0.07 27);
+  --color-rescript-300: oklch(79% 0.12 27);
+  --color-rescript-400: oklch(71% 0.16 27);
+  --color-rescript-500: oklch(63% 0.19 27);
+  --color-rescript-600: oklch(55% 0.17 27);
+  --color-rescript-700: oklch(47% 0.15 27);
+  --color-rescript-800: oklch(39% 0.12 27);
+  --color-rescript-900: oklch(31% 0.09 27);
+  --color-rescript-950: oklch(23% 0.06 27);
+  --font-inter: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+  /* Claude Design System Colors */
+  --color-claude-orange: #DA7756;
+  --color-claude-orange-light: #E8956F;
+  --color-claude-orange-dark: #C4684A;
+  --color-claude-cream: #FAF9F7;
+  --color-claude-white: #FFFFFF;
+  --color-claude-beige: #F5F4F0;
+  --color-claude-sand: #EDEAE3;
+  --color-claude-charcoal: #1A1A1A;
+  --color-claude-gray: #3D3D3D;
+  --color-claude-gray-medium: #6B6B6B;
+  --color-claude-gray-light: #9B9B9B;
+
+  /* Pokemon Type Colors */
+  --color-fire: #F08030;
+  --color-water: #6890F0;
+  --color-grass: #78C850;
+  --color-electric: #F8D030;
+  --color-psychic: #F85888;
+  --color-fighting: #C03028;
+  --color-flying: #A890F0;
+  --color-normal: #A8A878;
+  --color-bug: #A8B820;
+  --color-rock: #B8A038;
+  --color-ground: #E0C068;
+  --color-ice: #98D8D8;
+  --color-dragon: #7038F8;
+  --color-dark: #705848;
+  --color-fairy: #EE99AC;
+  --color-steel: #B8B8D0;
+  --color-ghost: #705898;
+  --color-poison: #A040A0;
+}
